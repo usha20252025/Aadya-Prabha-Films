@@ -48,6 +48,7 @@ If you want to preview it on your own computer before uploading:
 ## Notes
 
 - The logo is used in three places: the small round mark in the header/footer, and the
+- 
   full rectangular version in the hero. Both are already cropped and optimized — no need
   to touch them.
 - No stock photography or third-party images are used anywhere, by design.
